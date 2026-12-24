@@ -1,0 +1,65 @@
+font-family        = "GeistMono Nerd Font Mono"
+config-file        = ?auto/theme.ghostty 
+font-style         = Light
+font-size          = 13.5
+
+freetype-load-flags = hinting
+font-feature = -calt
+font-feature = -liga
+font-feature = -dlig
+
+confirm-close-surface  = false
+window-padding-balance = true
+window-padding-x       = 0
+window-padding-y       = 0
+window-padding-color   = background
+window-subtitle        = working-directory
+window-width = 125
+window-height = 35
+
+cursor-style = bar 
+cursor-style-blink = false
+cursor-opacity = 1
+
+shell-integration          = zsh
+shell-integration-features = no-cursor,no-sudo,title,path,ssh-env,ssh-terminfo
+
+custom-shader-animation = false
+custom-shader =
+
+# ── KDE Plasma ─────────────────────────────────────────────────────
+window-decoration   = server
+window-theme        = auto
+gtk-single-instance = true
+gtk-wide-tabs       = false
+gtk-tabs-location   = bottom
+linux-cgroup        = single-instance
+
+# ── Mouse & Clipboard ──────────────────────────────────────────────
+mouse-reporting                = true
+mouse-hide-while-typing        = true
+mouse-scroll-multiplier        = 3
+mouse-shift-capture            = true
+copy-on-select                 = true
+clipboard-trim-trailing-spaces = true
+clipboard-read  = ask
+clipboard-write = allow
+
+alpha-blending      = linear-corrected
+scrollback-limit    = 320000000
+image-storage-limit = 32000000
+link-previews       = true
+
+bell-features     = system,audio,attention,title
+app-notifications = clipboard-copy,config-reload
+
+quick-terminal-position               = top
+quick-terminal-autohide               = false
+quick-terminal-animation-duration     = 0.2
+quick-terminal-keyboard-interactivity = on-demand
+
+
+
+# tab
+gtk-wide-tabs = true 
+gtk-toolbar-style = flat 

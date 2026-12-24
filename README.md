@@ -12,3 +12,4 @@ Personal system configurations.
 ln -s ~/dotfiles/nvim ~/.config/nvim
 ```
 - `hypr/` — Hyprland compositor configuration (single-file `hyprland.lua`).
+- `ghostty/` — Ghostty terminal configuration, auto theme and cursor shader.
