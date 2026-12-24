@@ -1,0 +1,13 @@
+# dotfiles
+
+Personal system configurations.
+
+## Contents
+
+- `nvim/` — Neovim configuration (single-file `init.lua` with NvChad UI, LSP, completion, formatting, picker, AI completion).
+
+## Install
+
+```sh
+ln -s ~/dotfiles/nvim ~/.config/nvim
+```
