@@ -11,3 +11,4 @@ Personal system configurations.
 ```sh
 ln -s ~/dotfiles/nvim ~/.config/nvim
 ```
+- `hypr/` — Hyprland compositor configuration (single-file `hyprland.lua`).
