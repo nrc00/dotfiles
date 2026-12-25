@@ -153,6 +153,7 @@ require("which-key").setup({
 })
 
 require("tiny-inline-diagnostic").setup({
+	preset = "minimal",
 	options = {
 		multilines = { enabled = true, always_show = true },
 	},
@@ -709,19 +710,17 @@ do
 				o.name or "?",
 				minuet_enabled and "ON" or "OFF",
 				o.end_point or "?",
-				vim.trim(
-					vim.fn.system({
-						"curl",
-						"-s",
-						"-m",
-						"2",
-						"-o",
-						"/dev/null",
-						"-w",
-						"%{http_code}",
-						o.end_point or "",
-					})
-				),
+				vim.trim(vim.fn.system({
+					"curl",
+					"-s",
+					"-m",
+					"2",
+					"-o",
+					"/dev/null",
+					"-w",
+					"%{http_code}",
+					o.end_point or "",
+				})),
 				o.model or "?",
 				tostring(vim.b.minuet_virtual_text_auto_trigger)
 			)
